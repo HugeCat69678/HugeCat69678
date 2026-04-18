@@ -1,16 +1,45 @@
-## Hi there 👋
+## Hi, I’m HugeCat69678 (GitCat) 👋
 
-<!--
-**HugeCat69678/HugeCat69678** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://www.roblox.com/headshot-thumbnail/image?userId=2391152815&width=420&height=420&format=png" alt="robloxh0rker Roblox Avatar" width="220" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# HugeCat69678 (GitCat)
+
+**Student • Roblox Creator**
+
+<a href="https://www.roblox.com/users/2391152815/profile">Roblox Profile</a>
+&nbsp;•&nbsp;
+<a href="https://www.roblox.com/games/107790013214703/Hangouts">Play Hangouts</a>
+
+</div>
+
+---
+
+## 🎮 My Roblox Game
+### Hangouts
+A chill place to hang out and have fun.
+
+- Game: https://www.roblox.com/games/107790013214703/Hangouts
+- Profile: https://www.roblox.com/users/2391152815/profile
+
+---
+
+## 🌱 What I’m learning
+- Roblox Studio + building better maps
+- Scripting (Lua) to add cooler features
+- Making games more polished and fun
+
+---
+
+## 🤝 I’m open to
+- Feedback & playtesting on **Hangouts**
+- Collaborating with other Roblox devs (builders / scripters / UI)
+
+---
+
+## 📌 Quick info
+- Roblox: **robloxh0rker** (UserID: `2391152815`)
+- GitHub: **HugeCat69678**
+
+> If you try **Hangouts**, message me what you liked and what I should add next.
