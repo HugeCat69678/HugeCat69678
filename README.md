@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A2E2CE23DF58ED04229F9B14AC3377AA-Png/48/48/AvatarHeadshot/Png/noFilter" alt="robloxh0rker Roblox Avatar" width="100" />
+<img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A2E2CE23DF58ED04229F9B14AC3377AA-Png/420/420/AvatarHeadshot/Png/noFilter" alt="HugeCat69678 Avatar" width="220" />
 
 # HugeCat69678 (GitCat)
 
