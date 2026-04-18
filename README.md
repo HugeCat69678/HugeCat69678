@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://www.roblox.com/headshot-thumbnail/image?userId=2391152815&width=420&height=420&format=png" alt="robloxh0rker Roblox Avatar" width="220" />
+<img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A2E2CE23DF58ED04229F9B14AC3377AA-Png/48/48/AvatarHeadshot/Png/noFilter" alt="robloxh0rker Roblox Avatar" width="100" />
 
 # HugeCat69678 (GitCat)
 
