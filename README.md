@@ -2,9 +2,9 @@
 
 <img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A2E2CE23DF58ED04229F9B14AC3377AA-Png/420/420/AvatarHeadshot/Png/noFilter" width="100" />
 
-<h2>HugeCat69678</h2>
+<h2>HugeCat69678 🇱🇹 </h2>
 
-<p>Student · Roblox Creator · Lua</p>
+<p>Student · Roblox Creator</p>
 
 <a href="https://www.roblox.com/users/2391152815/profile">
   <img src="https://img.shields.io/badge/Roblox_Profile-141414?style=flat-square&logo=roblox&logoColor=white" />
