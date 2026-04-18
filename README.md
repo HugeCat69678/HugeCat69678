@@ -1,45 +1,45 @@
-## Hi, I’m HugeCat69678 (GitCat) 👋
-
 <div align="center">
 
-<img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A2E2CE23DF58ED04229F9B14AC3377AA-Png/420/420/AvatarHeadshot/Png/noFilter" alt="HugeCat69678 Avatar" width="220" />
+<img src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A2E2CE23DF58ED04229F9B14AC3377AA-Png/420/420/AvatarHeadshot/Png/noFilter" width="100" />
 
-# HugeCat69678 (GitCat)
+<h2>HugeCat69678</h2>
 
-**Student • Roblox Creator**
+<p>Student · Roblox Creator · Lua</p>
 
-<a href="https://www.roblox.com/users/2391152815/profile">Roblox Profile</a>
-&nbsp;•&nbsp;
-<a href="https://www.roblox.com/games/107790013214703/Hangouts">Play Hangouts</a>
+<a href="https://www.roblox.com/users/2391152815/profile">
+  <img src="https://img.shields.io/badge/Roblox_Profile-141414?style=flat-square&logo=roblox&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.roblox.com/games/107790013214703/Hangouts">
+  <img src="https://img.shields.io/badge/Play_Hangouts-00b388?style=flat-square&logo=roblox&logoColor=white" />
+</a>
 
 </div>
 
----
-
-## 🎮 My Roblox Game
-### Hangouts
-A chill place to hang out and have fun.
-
-- Game: https://www.roblox.com/games/107790013214703/Hangouts
-- Profile: https://www.roblox.com/users/2391152815/profile
+<br/>
 
 ---
 
-## 🌱 What I’m learning
-- Roblox Studio + building better maps
-- Scripting (Lua) to add cooler features
-- Making games more polished and fun
+### 🎮 &nbsp;Hangouts
+
+A chill Roblox game to hang out and have fun. Still actively building it out - feedback always welcome.
 
 ---
 
-## 🤝 I’m open to
-- Feedback & playtesting on **Hangouts**
-- Collaborating with other Roblox devs (builders / scripters / UI)
+### 🌱 &nbsp;Learning
+
+- Roblox Studio - map design & building
+- General game polish & feel
 
 ---
 
-## 📌 Quick info
-- Roblox: **robloxh0rker** (UserID: `2391152815`)
-- GitHub: **HugeCat69678**
+### 🤝 &nbsp;Open to
 
-> If you try **Hangouts**, message me what you liked and what I should add next.
+- Playtesting & feedback on Hangouts
+- Collabs with builders, scripters, or UI devs
+
+---
+
+<div align="center">
+<sub>Tried Hangouts? Message me - I want to know what you liked and what to add next.</sub>
+</div>
